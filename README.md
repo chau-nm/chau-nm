@@ -5,7 +5,7 @@ I'm **Nguyen Minh Chau**, a software developer passionate about learning and bui
 ---
 
 ### 🚀 What I'm working on
-- I'm currently working at [LOGICENTRA](https://linkedin.com/company/logicentra) and [JDB Gaming](https://www.jdbgaming.com), contributing to their projects.
+- I'm currently working at [LOGICENTRA](https://linkedin.com/company/logicentra), contributing to their projects.
 - I also build personal projects to practice and deepen my backend skills.
 
 ---
